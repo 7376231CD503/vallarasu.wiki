@@ -10,3 +10,5 @@ Welcome to the vallarasu wiki!
 ![Screenshot (22)](https://github.com/7376231CD503/vallarasu/assets/152054573/64547799-18ef-41d3-a7e2-e3678346092c)
 
 ![Screenshot (23)](https://github.com/7376231CD503/vallarasu/assets/152054573/dc62afee-b1c4-41c0-86c2-97aa813a4255)
+
+![Screenshot (29)](https://github.com/7376231CD503/vallarasu/assets/152054573/117da5ff-678c-4f2c-acc5-c4a803200622)

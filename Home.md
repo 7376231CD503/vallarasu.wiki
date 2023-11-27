@@ -1,4 +1,6 @@
 
+![Screenshot (42)](https://github.com/7376231CD503/vallarasu/assets/152054573/14b77be2-9887-4e51-a057-d0513fe9215e)
+
 ![Screenshot (28)](https://github.com/7376231CD503/vallarasu/assets/152054573/6402d7fa-5e75-4cef-ba72-505d04de59a7)
 Welcome to the vallarasu wiki!
 
